@@ -266,3 +266,7 @@ doc_events = {
     }
 }
 
+fixtures = [
+    "Report"
+]
+

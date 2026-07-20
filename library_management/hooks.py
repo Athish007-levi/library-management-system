@@ -26,7 +26,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/library_management/css/library_management.css"
-# app_include_js = "/assets/library_management/js/library_management.js"
+app_include_js = "/assets/library_management/js/library_management.js"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/library_management/css/library_management.css"
@@ -255,4 +255,14 @@ app_license = "mit"
 # ------------
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
+
+doc_events = {
+    "Library Member": {
+        "after_insert": "library_management.events.member.send_welcome_email"
+    },
+
+    "Book": {
+        "before_insert": "library_management.events.book.set_book_status"
+    }
+}
 
